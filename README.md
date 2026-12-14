@@ -79,6 +79,8 @@ node bin/signal-view.js --demo    # a demonstration waveform: clock, counter, SP
 
 Node.js 22.13 or newer. The manual, also in the program (**Help**, F1):
 docs/manual.md, in Polish docs/podrecznik.md.
+The manual test plan (in Polish), use cases in the order of work, with what an agent can
+run and what needs a person: docs/testy-manualne.md.
 
 ## Licence
 
