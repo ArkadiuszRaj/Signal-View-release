@@ -4,7 +4,7 @@ Shows the waveforms of a file in the browser: one-bit signals, buses and analog 
 shared time axis, with cursors and jumps from edge to edge. One of the View family of
 programs (Start View starts them).
 
-!The Signal View window
+![The Signal View window](img/okno.png)
 
 **State:** the first usable stage. It reads **VCD** (with its `$var string`s) and **CSV** exports of oscilloscopes and
 logic analysers (a CSV's columns chosen in a window); the plan's other formats (sigrok `.sr`, FST) and live capture are not written yet. The changes of a file are kept in blocks: up to 256 MB in memory, the
@@ -61,6 +61,10 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Signal-
 | macOS (Apple silicon) | `signal-view-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
 
 Start View installs and starts it too.
+
+The manual as PDF:
+[Signal-View-manual.pdf](https://github.com/ArkadiuszRaj/Signal-View-release/releases/latest/download/Signal-View-manual.pdf),
+[Signal-View-podrecznik.pdf](https://github.com/ArkadiuszRaj/Signal-View-release/releases/latest/download/Signal-View-podrecznik.pdf).
 
 ## Updates
 
