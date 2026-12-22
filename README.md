@@ -58,7 +58,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Signal-
 | Windows, portable | `signal-view-<version>-win64.zip` | unzip anywhere, run `signal-view.exe` |
 | Debian, Ubuntu | `signal-view_<version>_amd64.deb` | `sudo apt install ./signal-view_<version>_amd64.deb`; the menu entry, `signal-view` on the command line |
 | any Linux | `signal-view-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `signal-view-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
+| macOS (Apple silicon) | `signal-view-<version>-macos-arm64.zip` | Signal View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 Start View installs and starts it too.
 
